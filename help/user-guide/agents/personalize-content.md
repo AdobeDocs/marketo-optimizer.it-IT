@@ -19,9 +19,9 @@ topic_v2:
     internal-label: Personalization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 2c26dd06e5aad24308b3220ab2e276fbe8773730
+source-git-commit: 48373792b0f62d999a94fdf31977759d0b9c759a
 workflow-type: tm+mt
-source-wordcount: '1440'
+source-wordcount: '1439'
 ht-degree: 0%
 ---
 
@@ -147,7 +147,7 @@ Seleziona **[!UICONTROL Personalizza e-mail]** dal menu _Altro_ di una bozza di 
 
 <!-- screenshot: "Personalized variants" grid showing persona cards with subject, headline, body, Preview, and the info-icon insight tooltip -->
 
-## Output salvato e utilizzo in un percorso {#saved-output}
+## Usa output salvato in un percorso {#saved-output}
 
 A prescindere dal flusso da cui inizi, la personalizzazione produce un singolo messaggio e-mail _personalizzato dall&#39;intelligenza artificiale_ archiviato nella libreria di intelligenza artificiale. L&#39;e-mail contiene [contenuti condizionali](../content/conditional-content.md) blocchi impostati dall&#39;utente tipo. Per modificare le sezioni, aprirle nello [spazio di progettazione visivo](../content/email-authoring.md) e per visualizzare in anteprima la risoluzione di ogni blocco con chiave utente tipo, utilizzare **[!UICONTROL Simula contenuto]**.
 
