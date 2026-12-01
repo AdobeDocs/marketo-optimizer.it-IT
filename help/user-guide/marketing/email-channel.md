@@ -18,14 +18,14 @@ topic_v2:
     internal-label: Optimization
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 8c2e4b17decc42fe5efe36f5bd50ebceacb5d8a1
+source-git-commit: 2c26dd06e5aad24308b3220ab2e276fbe8773730
 workflow-type: tm+mt
-source-wordcount: '2734'
-ht-degree: 3%
+source-wordcount: '2830'
+ht-degree: 4%
 ---
 # Creare e-mail e aggiungerle ai percorsi
 
-[!DNL Adobe Marketo Optimizer] offre agli esperti di marketing B2B un&#39;esperienza moderna di authoring e consegna di e-mail di livello enterprise, per consentirti di creare, pubblicare e inviare e-mail dai tuoi programmi e percorsi.
+[!DNL Adobe Marketo Optimizer] offre agli esperti di marketing B2B un&#39;esperienza moderna di authoring e consegna di e-mail di livello enterprise, che consente di creare, pubblicare e inviare e-mail dai programmi e dai percorsi.
 
 Le e-mail sono risorse autonome, quindi non è necessario un percorso per crearne una. [Crea un&#39;e-mail](#create-email-from-programs) in un programma o in una delle sue cartelle, [pubblicala](#publish-email) quando è pronta, quindi [inviala da qualsiasi percorso di tale programma](#add-email-from-journey).
 
@@ -60,7 +60,7 @@ Lo stato dell’e-mail determina la disponibilità dell’azione:
 
 Assicurati che il tuo ruolo utente includa le [autorizzazioni prodotto](../start/permissions-reference.md) seguenti per le attività che esegui:
 
-* **[!UICONTROL Visualizza programmi B2B]** e **[!UICONTROL Visualizza cartelle B2B]** - Visualizza i programmi e le cartelle in cui risiedono le e-mail.
+* **[!UICONTROL Visualizza programmi B2B]** e **[!UICONTROL Visualizza cartelle B2B]**: visualizza i programmi e le cartelle in cui risiedono le e-mail.
 * **[!UICONTROL Visualizza e-mail B2B]** - Visualizza messaggi e-mail.
 * **[!UICONTROL Gestione e-mail B2B]**: crea, modifica, duplica, rinomina, elimina e pubblica e-mail.
 * **[!UICONTROL Gestisci Percorsi di persone B2B]** - Aggiungi o sostituisci azioni e-mail in un percorso di persone. Per l&#39;accesso in sola lettura ai percorsi, utilizzare **[!UICONTROL Visualizza Percorsi di persone B2B]**.
@@ -69,7 +69,7 @@ Assicurati che il tuo ruolo utente includa le [autorizzazioni prodotto](../start
 Autorizzazioni aggiuntive sono necessarie solo se si eseguono le seguenti operazioni di impostazione o invio correlate:
 
 * **[!UICONTROL Gestisci programmi B2B]** - Crea un programma se non ne esiste già uno.
-* **[!UICONTROL Gestione configurazioni canali B2B]** e **[!UICONTROL Visualizza impostazioni e-mail B2B]** - Crea una configurazione del canale e-mail. Gli amministratori devono inoltre **[!UICONTROL Gestire le impostazioni delle e-mail B2B]** per configurare le impostazioni di consegna delle e-mail.
+* **[!UICONTROL Gestione configurazioni canali B2B]** e **[!UICONTROL Visualizzazione impostazioni e-mail B2B]** — Crea una configurazione del canale e-mail. Gli amministratori devono inoltre **[!UICONTROL Gestire le impostazioni delle e-mail B2B]** per configurare le impostazioni di consegna delle e-mail.
 * **[!UICONTROL Pubblica Percorsi di persone B2B]** - Pubblica il percorso che invia l&#39;e-mail.
 
 Prima di creare un’e-mail, conferma quanto segue:
@@ -198,11 +198,11 @@ Una bozza di messaggio e-mail ha tre schede: **[!UICONTROL Proprietà]**, **[!UI
 
 1. (Facoltativo) Selezionare la casella di controllo **[!UICONTROL Ottimizza dimensioni HTML]** per ridurre le dimensioni del HTML di posta elettronica durante il processo di pubblicazione.
 
-   Questo aiuta a prevenire il clipping delle e-mail in client come Gmail. Gmail tronca i messaggi superiori a 100 KB. Per ulteriori informazioni, vedere [_Ottimizzare le dimensioni del HTML e-mail_](#optimize-html-size).
+   Questo è utile per evitare che l’e-mail risulti tagliata in client come Gmail. Gmail tronca i messaggi superiori a 100 KB. Per ulteriori informazioni, vedere [_Ottimizzare le dimensioni del HTML e-mail_](#optimize-html-size).
 
 1. Fai clic su **[!UICONTROL Modifica corpo dell&#39;e-mail]** per accedere agli strumenti di progettazione visiva e avviare [la creazione del contenuto](../content/email-authoring.md).
 
-   In alternativa, puoi fare clic su **[!UICONTROL Editor di codice]** per scrivere il codice del tuo contenuto in HTML normale. Se disponi di HTML da riutilizzare per la progettazione delle e-mail, puoi copiarlo e incollarlo nell’editor.
+   In alternativa, puoi fare clic su **[!UICONTROL Editor di codice]** per scrivere il codice del tuo contenuto in HTML normale. Se disponi di HTML da riutilizzare per la progettazione delle e-mail, puoi inserirlo nell’editor.
 
 ### Controllare gli avvisi {#alerts}
 
@@ -301,7 +301,16 @@ Puoi utilizzare la stessa e-mail in più percorsi. Ogni volta che la selezioni, 
 
    * **[!UICONTROL Selezionare un&#39;e-mail dalla struttura del programma]**. Scegliere questa opzione per utilizzare un&#39;e-mail pubblicata dal programma del percorso o dalle relative cartelle.
 
-   * **[!UICONTROL Utilizza un&#39;e-mail personalizzata con IA]** - Scegli questa opzione per utilizzare un&#39;e-mail generata con IA. Queste e-mail sono ottimizzate in modo che i client di posta in arrivo assistiti da AI inseriscano nelle offerte e nelle chiamate all’azione i riepiloghi e le risposte.
+   * **[!UICONTROL Utilizza un&#39;e-mail personalizzata con IA]** - Scegli questa opzione per utilizzare un&#39;e-mail generata con IA. Il messaggio e-mail racchiude varianti basate su utenti tipo come contenuto condizionale, in modo che ogni destinatario riceva automaticamente la versione che corrisponde al proprio utente tipo quando il percorso lo invia.
+
+   Le due origini e-mail funzionano in modo diverso in un percorso:
+
+   | | E-mail dalla struttura del programma | E-mail personalizzata con IA |
+   | --- | --- | --- |
+   | Scelta | _[!UICONTROL Finestra di dialogo Seleziona e-mail]_, in cui sono elencate le e-mail pubblicate dal programma e dalle relative cartelle | _[!UICONTROL Seleziona una finestra di dialogo e-mail generata dall&#39;intelligenza artificiale]_ in cui sono elencate le e-mail salvate nella libreria di intelligenza artificiale |
+   | Configurazione dei canali | Definito nell’e-mail selezionata | Selezionato nella scheda **[!UICONTROL Azioni]** dopo aver fatto clic su **[!UICONTROL Modifica e-mail]** |
+   | Pubblicazione | Non appena selezionato | Quando pubblichi il percorso |
+   | Modifica in corso | Sola lettura | Modificabile con **[!UICONTROL Modifica e-mail]** fino alla pubblicazione del percorso |
 
    ![Azione - Origine e-mail](./assets/person-action-node-email-source.png){width="600"}
 
@@ -325,7 +334,7 @@ Puoi utilizzare la stessa e-mail in più percorsi. Ogni volta che la selezioni, 
 
    * **_E-mail personalizzata dall&#39;IA:_** Nella finestra di dialogo _[!UICONTROL Seleziona un&#39;e-mail generata dall&#39;IA]_, individua e seleziona l&#39;e-mail personalizzata.
 
-     Seleziona un’e-mail personalizzata dall’elenco. La finestra di dialogo elenca le _e-mail personalizzate ai_ memorizzate nella libreria AI. Per ulteriori informazioni, consulta Personalizzare il contenuto delle e-mail per utente tipo.
+     Seleziona un’e-mail personalizzata dall’elenco. La finestra di dialogo elenca le _e-mail personalizzate ai_ memorizzate nella libreria AI. Per completare la configurazione del messaggio e-mail, inclusa la configurazione del canale, vedere [Output salvato e utilizzo in un percorso](../agents/personalize-content.md#saved-output).
 
      ![Seleziona una finestra di dialogo e-mail generata da IA](./assets/person-action-node-email-select-ai-generated.png){width="450" zoomable="yes"}
 
@@ -356,7 +365,7 @@ Poiché la copia del percorso è di sola lettura, è possibile sostituirla anzic
 >[!CONTEXTUALHELP]
 >id="ajo-b2b-prime_email_minification"
 >title="Ridurre la dimensione dell’HTML"
->abstract="Abilita questa opzione per comprimere l’HTML dell’e-mail durante la pubblicazione rimuovendo spazi vuoti, rientri e commenti non essenziali non necessari. Questo aiuta a prevenire il clipping delle e-mail in client come Gmail. Gmail tronca i messaggi superiori a 100 KB."
+>abstract="Abilita questa opzione per comprimere l’HTML dell’e-mail durante la pubblicazione rimuovendo spazi vuoti, rientri e commenti non essenziali non necessari. Questo è utile per evitare che l’e-mail risulti tagliata in client come Gmail. Gmail tronca i messaggi superiori a 100 KB."
 
 [!DNL Marketo Optimizer] consente di comprimere la versione di e-mail HTML durante il processo di pubblicazione rimuovendo spazi vuoti, rientri e commenti non essenziali. Le dimensioni ridotte di HTML consentono di:
 

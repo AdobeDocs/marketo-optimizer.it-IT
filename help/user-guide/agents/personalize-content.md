@@ -19,9 +19,9 @@ topic_v2:
     internal-label: Personalization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: d46d6ad64726b6a4fb07e10c081b08e7336f151a
+source-git-commit: 48373792b0f62d999a94fdf31977759d0b9c759a
 workflow-type: tm+mt
-source-wordcount: '1238'
+source-wordcount: '1439'
 ht-degree: 0%
 ---
 
@@ -85,7 +85,7 @@ Questo flusso crea una nuova e-mail e la personalizza nella stessa conversazione
 
 1. **Selezionare le sezioni da personalizzare**, ad esempio la sezione dell&#39;oggetto o del corpo, ed esaminare le varianti generate.
 
-   Rigenera una variante se non rientra nel testo. Il numero di coorti tipo non è fisso. Dipende dal gruppo di destinazione e dai dati.
+   Rigenerare una variante se non è adatta. Il numero di coorti tipo non è fisso. Dipende dal gruppo di destinazione e dai dati.
 
 1. **Salva l&#39;e-mail**.
 
@@ -135,7 +135,7 @@ Seleziona **[!UICONTROL Personalizza e-mail]** dal menu _Altro_ di una bozza di 
 
 1. **Rivedi le varianti generate.**
 
-   Le varianti possono anche variare a seconda del settore, come un CXO nel settore sanitario rispetto ai servizi finanziari. [!DNL Coworker] presenta una griglia di **[!UICONTROL varianti personalizzate]**, una scheda per coorte tipo, con oggetto, titolo, corpo e un&#39;opzione **[!UICONTROL Anteprima]**.
+   Le varianti possono anche differire per settore, come un CXO nel settore sanitario rispetto ai servizi finanziari. [!DNL Coworker] presenta una griglia di **[!UICONTROL varianti personalizzate]**, una scheda per coorte tipo, con oggetto, titolo, corpo e un&#39;opzione **[!UICONTROL Anteprima]**.
 
    Seleziona l&#39;icona _Informazioni_ su una scheda per visualizzare l&#39;insight per quella variante (l&#39;utente su cui si basa e l&#39;insight di coinvolgimento che l&#39;ha informata) e se necessario rigenera una variante.
 
@@ -147,15 +147,39 @@ Seleziona **[!UICONTROL Personalizza e-mail]** dal menu _Altro_ di una bozza di 
 
 <!-- screenshot: "Personalized variants" grid showing persona cards with subject, headline, body, Preview, and the info-icon insight tooltip -->
 
-## Output salvato e utilizzo in un percorso {#saved-output}
+## Usa output salvato in un percorso {#saved-output}
 
 A prescindere dal flusso da cui inizi, la personalizzazione produce un singolo messaggio e-mail _personalizzato dall&#39;intelligenza artificiale_ archiviato nella libreria di intelligenza artificiale. L&#39;e-mail contiene [contenuti condizionali](../content/conditional-content.md) blocchi impostati dall&#39;utente tipo. Per modificare le sezioni, aprirle nello [spazio di progettazione visivo](../content/email-authoring.md) e per visualizzare in anteprima la risoluzione di ogni blocco con chiave utente tipo, utilizzare **[!UICONTROL Simula contenuto]**.
 
-Per utilizzare l&#39;e-mail in un percorso, aggiungi un [Invia nodo e-mail](../marketing/action-nodes.md) e seleziona **[!UICONTROL Utilizza un&#39;e-mail personalizzata con IA]**.
+Il sistema aggiunge un’e-mail personalizzata con IA a un percorso in modo diverso rispetto a un’e-mail dalla struttura del programma. Selezionala dalla libreria AI all&#39;interno del nodo _Invia e-mail_, imposta una configurazione di canale e viene pubblicata al momento della pubblicazione del percorso.
 
-![Azione - Invia e-mail - Utilizza un&#39;e-mail personalizzata con IA](../marketing/assets/person-action-node-email-source-personalized.png){width="450"}
+1. Nell&#39;area di lavoro del percorso, seleziona o aggiungi un [_Esegui un&#39;azione_ nodo](../marketing/action-nodes.md#add-an-action-node) e imposta **[!UICONTROL Seleziona azione]** su **[!UICONTROL Invia e-mail]**.
 
-Quindi scegli l’e-mail salvata. Applica normalmente la configurazione e le regole aziendali al nodo.
+1. In _[!UICONTROL Origine e-mail]_, seleziona **[!UICONTROL Utilizza un&#39;e-mail personalizzata con IA]**, quindi fai clic su **[!UICONTROL Seleziona e-mail]**.
+
+   ![Azione - Invia e-mail - Utilizza un&#39;e-mail personalizzata con IA](../marketing/assets/person-action-node-email-source-personalized.png){width="450"}
+
+1. Nella finestra di dialogo _[!UICONTROL Seleziona un&#39;e-mail generata da IA]_, seleziona la casella di controllo per l&#39;e-mail desiderata e fai clic su **[!UICONTROL Seleziona]**.
+
+   La finestra di dialogo elenca le e-mail salvate nella libreria AI.
+
+   ![Seleziona una finestra di dialogo e-mail generata da IA](../marketing/assets/person-action-node-email-select-ai-generated.png){width="450" zoomable="yes"}
+
+1. Nelle proprietà del nodo, fai clic su **[!UICONTROL Modifica e-mail]**.
+
+   Il nodo ora mostra il nome dell’e-mail, che viene visualizzato sotto il percorso nella struttura dei programmi con un’icona rossa perché non è ancora stato pubblicato.
+
+1. Nella scheda **[!UICONTROL Azioni]**, seleziona la **[!UICONTROL configurazione del canale e-mail]**.
+
+   Questa configurazione è necessaria per pubblicare il percorso.
+
+   ![Scheda Azioni con la configurazione del canale e-mail e l&#39;e-mail non pubblicata nel percorso della struttura dei programmi](../marketing/assets/person-action-node-email-ai-channel-configuration.png){width="700" zoomable="yes"}
+
+1. Torna al percorso e [pubblicalo](../marketing/person-journeys.md#publish).
+
+Quando il percorso viene pubblicato, l’e-mail personalizzata con IA viene pubblicata con esso e la relativa icona sotto il percorso nella struttura dei programmi cambia da rosso a verde. Se l&#39;icona non viene modificata immediatamente, aggiornare la struttura dei programmi.
+
+![Icona e-mail verde visualizzata dopo la pubblicazione del percorso](../marketing/assets/person-action-node-email-ai-published.png){width="350"}
 
 ## Comportamento in fase di esecuzione {#run-time-behavior}
 
