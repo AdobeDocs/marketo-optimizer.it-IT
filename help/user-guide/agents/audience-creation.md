@@ -19,11 +19,9 @@ topic_v2:
     internal-label: Personalization
 source-git-commit: 43b1b5ba8415d7a7f3291c12c3db4cc333b673c4
 workflow-type: tm+mt
-source-wordcount: 1464
+source-wordcount: '1464'
 ht-degree: 0%
-
 ---
-
 # Creare tipi di pubblico per i programmi
 
 In [!DNL Adobe Marketo Optimizer], [_elenchi di persone_](../audiences/people-lists.md) definiscono il pubblico per i percorsi di persone, sia come elenchi basati su filtri dinamici che vengono aggiornati automaticamente, sia come elenchi statici con appartenenza fissa. Dall&#39;interfaccia di [chat](./chat-interface.md), l&#39;_creazione pubblico_ [abilità](./skills.md) crea, adatta e modifica gli elenchi di persone tramite una conversazione guidata.
