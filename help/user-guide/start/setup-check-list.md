@@ -1,6 +1,6 @@
 ---
 title: Elenco di controllo per l'installazione
-description: Completa le attività di configurazione iniziali per l’istanza di Marketo Optimizer, inclusa la configurazione dell’accesso utente e l’infrastruttura di recapito messaggi e-mail.
+description: Completa le attività di configurazione iniziali per l’istanza Marketo Optimizer, inclusa la configurazione dell’accesso utente e l’infrastruttura di recapito messaggi e-mail.
 TQID: 'https://experienceleague.adobe.com/XEPKIa88-L7mdPz1opKegY1pdEF4Qyls0nLVJBQSaJk'
 product_v2:
   - id: a8deb403-4b0c-4f5a-95c6-5e5bedc292ed
@@ -10,10 +10,10 @@ feature_v2:
     internal-label: Setup
   - id: 64b90904-e4f0-5c1b-a871-8c6a40b204a1
     internal-label: Journeys
-source-git-commit: cf3d8c71c9301ee038cc1b31968d30aba34d1fc7
+source-git-commit: e3a70bbf2dc462ec26b6724be44fe5d90bf6d80d
 workflow-type: tm+mt
-source-wordcount: '265'
-ht-degree: 10%
+source-wordcount: '261'
+ht-degree: 11%
 ---
 # Elenco di controllo per l’installazione
 
@@ -21,7 +21,7 @@ Completa queste attività per abilitare la funzionalità nell&#39;istanza [!DNL 
 
 ## Abilita accesso utente {#enable-user-access}
 
-Una volta completato il provisioning e quando le sandbox sono associate, configura l&#39;accesso [!DNL Journey Optimizer B2B Edition] per il team e gli utenti.
+Una volta completato il provisioning e quando le sandbox sono associate, configura l&#39;accesso [!DNL Marketo Optimizer] per il team e gli utenti.
 
 <table>
 <thead>
@@ -37,13 +37,13 @@ Una volta completato il provisioning e quando le sandbox sono associate, configu
 </tr>
 <tr>
 <td><img src="../assets/do-not-localize/icon-checkbox.svg" width="25" alt="Casella di controllo per l'attività"/></td>
-<td>Creazione di un profilo di prodotto Journey Optimizer B2B edition in Admin Console (solo configurazione una tantum/iniziale)</td>
+<td>Creare un profilo di prodotto in Admin Console (solo configurazione una tantum/iniziale)</td>
 <td><a href="./user-management.md#create-profile">Crea profilo</a></td>
 </tr>
 <tr>
 <td><img src="../assets/do-not-localize/icon-checkbox.svg" width="25" alt="Casella di controllo per l'attività"/></td>
 <td>Aggiungere un gruppo di utenti in Admin Console</td>
-<td><a href="./user-management.md#add-user-group">Aggiungi gruppo utenti</a></td>
+<td><a href="./user-management.md#add-user-group">Aggiungi gruppo di utenti</a></td>
 </tr>
 <tr>
 <td><img src="../assets/do-not-localize/icon-checkbox.svg" width="25" alt="Casella di controllo per l'attività"/></td>
