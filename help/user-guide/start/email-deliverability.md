@@ -232,7 +232,7 @@ Per istruzioni dettagliate sui provider DNS comuni, consulta le sezioni seguenti
 #### AWS Route 53 {#aws-route-53}
 
 1. Accedere ad AWS Management Console e aprire **[!UICONTROL Route 53]**.
-1. Seleziona **[!UICONTROL Zone ospitate]**, quindi scegli la zona ospitata per il tuo dominio.
+1. Select **[!UICONTROL Zone ospitate]**, quindi scegliere la zona ospitata per il dominio.
 1. Fare clic su **[!UICONTROL Crea record]** e mantenere i criteri di routing impostati su **[!UICONTROL Routing semplice]**.
 1. Per ogni riga nel file CSV:
 
@@ -268,7 +268,7 @@ Per istruzioni dettagliate sui provider DNS comuni, consulta le sezioni seguenti
 #### DNS AZURE {#azure-dns}
 
 1. Accedi al portale Azure e apri **[!UICONTROL zone DNS]**.
-1. Selezionare la zona DNS per il dominio.
+1. Select la zona DNS del dominio.
 1. Fare clic su **[!UICONTROL + Set di record]**.
 1. Per ogni riga nel file CSV:
 
@@ -287,7 +287,7 @@ Per istruzioni dettagliate sui provider DNS comuni, consulta le sezioni seguenti
 #### DNS di Google Cloud {#google-cloud-dns}
 
 1. Apri la console Google Cloud e vai a **[!UICONTROL Servizi di rete]** > **[!UICONTROL DNS cloud]**.
-1. Seleziona la zona per il dominio.
+1. Select l’area del dominio.
 1. Fai clic su **[!UICONTROL Aggiungi standard]** per aggiungere un set di record.
 1. Per ogni riga nel file CSV:
 

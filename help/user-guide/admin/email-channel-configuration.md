@@ -53,7 +53,7 @@ Una configurazione del canale è l’oggetto centrale che unisce l’identità d
 1. Fai clic su **[!UICONTROL Crea configurazione canale]**.
 1. Immettere un nome (ad esempio, _Marketing B2B Contoso - Nord America_) e una descrizione facoltativa.
 1. Seleziona il canale **[!UICONTROL E-mail]**.
-1. (Facoltativo) Seleziona i tag per categorizzare la configurazione.
+1. (Facoltativo) Tag Select per categorizzare la configurazione.
 1. Nella sezione **[!UICONTROL Tipo di e-mail]**, scegli Marketing o Transazionale.
 1. Nella sezione **[!UICONTROL Sottodominio]**, seleziona un sottodominio delegato in precedenza.
 1. Nella sezione **[!UICONTROL Pool IP]** selezionare un pool IP attivo.

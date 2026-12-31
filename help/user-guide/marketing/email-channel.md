@@ -196,7 +196,7 @@ Una bozza di messaggio e-mail ha tre schede: **[!UICONTROL Proprietà]**, **[!UI
 
    Fai clic sull&#39;icona _Personalizza_ ( ![Icona Personalizza](../assets/do-not-localize/icon-personalize.svg) ) per utilizzare un token di personalizzazione nel campo.
 
-1. (Facoltativo) Selezionare la casella di controllo **[!UICONTROL Ottimizza dimensioni HTML]** per ridurre le dimensioni del HTML di posta elettronica durante il processo di pubblicazione.
+1. (Facoltativo) Select la casella di controllo **[!UICONTROL Ottimizza dimensioni HTML]** per ridurre le dimensioni del HTML e-mail durante il processo di pubblicazione.
 
    Questo è utile per evitare che l’e-mail risulti tagliata in client come Gmail. Gmail tronca i messaggi superiori a 100 KB. Per ulteriori informazioni, vedere [_Ottimizzare le dimensioni del HTML e-mail_](#optimize-html-size).
 
@@ -295,7 +295,7 @@ Puoi utilizzare la stessa e-mail in più percorsi. Ogni volta che la selezioni, 
 
 1. Apri il percorso e seleziona o aggiungi un [_Azione_ nodo](action-nodes.md#add-an-action-node).
 
-1. In _[!UICONTROL Seleziona azione]_, scegli **[!UICONTROL Invia e-mail]**.
+1. In _[!UICONTROL Azione Select]_, scegli **[!UICONTROL Invia e-mail]**.
 
 1. In _[!UICONTROL Origine e-mail]_, scegliere una delle opzioni seguenti:
 
@@ -307,7 +307,7 @@ Puoi utilizzare la stessa e-mail in più percorsi. Ogni volta che la selezioni, 
 
    | | E-mail dalla struttura del programma | E-mail personalizzata con IA |
    | --- | --- | --- |
-   | Scelta | _[!UICONTROL Finestra di dialogo Seleziona e-mail]_, in cui sono elencate le e-mail pubblicate dal programma e dalle relative cartelle | _[!UICONTROL Seleziona una finestra di dialogo e-mail generata dall&#39;intelligenza artificiale]_ in cui sono elencate le e-mail salvate nella libreria di intelligenza artificiale |
+   | Scelta | _[!UICONTROL Finestra di dialogo e-mail di Select]_, in cui sono elencate le e-mail pubblicate dal programma e dalle relative cartelle | _[!UICONTROL Select: finestra di dialogo e-mail generata dall&#39;intelligenza artificiale]_ in cui sono elencate le e-mail salvate nella libreria di intelligenza artificiale |
    | Configurazione dei canali | Definito nell’e-mail selezionata | Selezionato nella scheda **[!UICONTROL Azioni]** dopo aver fatto clic su **[!UICONTROL Modifica e-mail]** |
    | Pubblicazione | Non appena selezionato | Quando pubblichi il percorso |
    | Modifica in corso | Sola lettura | Modificabile con **[!UICONTROL Modifica e-mail]** fino alla pubblicazione del percorso |
@@ -316,13 +316,13 @@ Puoi utilizzare la stessa e-mail in più percorsi. Ogni volta che la selezioni, 
 
    Il nodo mostra un nome e-mail vuoto fino a quando non scegli un’e-mail.
 
-1. Fai clic su **[!UICONTROL Seleziona e-mail]**.
+1. Fai clic su **[!UICONTROL E-mail Select]**.
 
-   * **_E-mail struttura programma:_** Nella finestra di dialogo _[!UICONTROL Seleziona e-mail]_, individua e seleziona l&#39;e-mail.
+   * **_E-mail struttura programma:_** Nella finestra di dialogo _[!UICONTROL E-mail Select]_, individua e seleziona l&#39;e-mail.
 
-     Utilizza **[!UICONTROL Ricerca e-mail]** per filtrare, se necessario. Seleziona un messaggio e-mail nell’elenco per visualizzarne l’anteprima e controllare l’oggetto.
+     Utilizza **[!UICONTROL Ricerca e-mail]** per filtrare, se necessario. Select un messaggio e-mail nell’elenco per visualizzarne l’anteprima e controllare l’oggetto.
 
-     ![Seleziona finestra di dialogo e-mail](./assets/email-select-dialog.png){width="600" zoomable="yes"}
+     ![Finestra di dialogo e-mail di Select](./assets/email-select-dialog.png){width="600" zoomable="yes"}
 
      >[!NOTE]
      >
@@ -332,9 +332,9 @@ Puoi utilizzare la stessa e-mail in più percorsi. Ogni volta che la selezioni, 
 
      Viene utilizzato il nome originale seguito da `_copy`. Rinominalo in qualcosa che abbia senso nel contesto del percorso.
 
-   * **_E-mail personalizzata dall&#39;IA:_** Nella finestra di dialogo _[!UICONTROL Seleziona un&#39;e-mail generata dall&#39;IA]_, individua e seleziona l&#39;e-mail personalizzata.
+   * **_E-mail personalizzata AI:_** Nella finestra di dialogo _[!UICONTROL Select an AI-generated email]_, individua e seleziona l&#39;e-mail personalizzata.
 
-     Seleziona un’e-mail personalizzata dall’elenco. La finestra di dialogo elenca le _e-mail personalizzate ai_ memorizzate nella libreria AI. Per completare la configurazione del messaggio e-mail, inclusa la configurazione del canale, vedere [Output salvato e utilizzo in un percorso](../agents/personalize-content.md#saved-output).
+     Select un’e-mail personalizzata dall’elenco. La finestra di dialogo elenca le _e-mail personalizzate ai_ memorizzate nella libreria AI. Per completare la configurazione del messaggio e-mail, inclusa la configurazione del canale, vedere [Output salvato e utilizzo in un percorso](../agents/personalize-content.md#saved-output).
 
      ![Seleziona una finestra di dialogo e-mail generata da IA](./assets/person-action-node-email-select-ai-generated.png){width="450" zoomable="yes"}
 
